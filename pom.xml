@@ -5,11 +5,11 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.qaverse.smart</groupId>
-    <artifactId>smart-contract</artifactId>
+    <artifactId>smart-navigation</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
 
-    <name>smart-contract</name>
+    <name>smart-navigation</name>
     <description>Smart Automation Core Contracts</description>
 
     <properties>
@@ -18,6 +18,17 @@
     </properties>
 
     <dependencies>
+    
+     <dependency>
+        <groupId>com.qaverse</groupId>
+        <artifactId>smart-core</artifactId>
+        <version>1.0.0</version>
+    </dependency>
+<dependency>
+            <groupId>org.seleniumhq.selenium</groupId>
+            <artifactId>selenium-java</artifactId>
+            <version>4.38.0</version>
+        </dependency>
     </dependencies>
 
     <build>

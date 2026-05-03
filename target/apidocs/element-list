@@ -1,1 +1,5 @@
-com.qaverse.smart.contracts.assertion
+com.qaverse.smart.navigation
+com.qaverse.smart.navigation.api
+com.qaverse.smart.navigation.engine
+com.qaverse.smart.navigation.hooks
+com.qaverse.smart.navigation.model

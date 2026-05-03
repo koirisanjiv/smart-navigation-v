@@ -1,1 +1,1 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.qaverse.smart.contracts.assertion"}];updateSearchResults();
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.qaverse.smart.navigation"},{"l":"com.qaverse.smart.navigation.api"},{"l":"com.qaverse.smart.navigation.engine"},{"l":"com.qaverse.smart.navigation.hooks"},{"l":"com.qaverse.smart.navigation.model"}];updateSearchResults();

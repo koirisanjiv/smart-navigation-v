@@ -1,2 +1,6 @@
-/home/uffizio/eclipse-workspace/smart-contract/src/main/java/com/qaverse/smart/contracts/assertion/AssertionListener.java
-/home/uffizio/eclipse-workspace/smart-contract/src/main/java/com/qaverse/smart/contracts/assertion/AssertionStrategy.java
+/home/uffizio/eclipse-workspace/smart-navigation/src/main/java/com/qaverse/smart/navigation/NavigationContext.java
+/home/uffizio/eclipse-workspace/smart-navigation/src/main/java/com/qaverse/smart/navigation/api/NavigationExecutor.java
+/home/uffizio/eclipse-workspace/smart-navigation/src/main/java/com/qaverse/smart/navigation/engine/DefaultNavigationExecutor.java
+/home/uffizio/eclipse-workspace/smart-navigation/src/main/java/com/qaverse/smart/navigation/engine/NavigationEngine.java
+/home/uffizio/eclipse-workspace/smart-navigation/src/main/java/com/qaverse/smart/navigation/hooks/NavigationHook.java
+/home/uffizio/eclipse-workspace/smart-navigation/src/main/java/com/qaverse/smart/navigation/model/NavigationPath.java
